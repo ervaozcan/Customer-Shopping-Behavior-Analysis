@@ -37,8 +37,7 @@ Raw CSV  →  Python (clean & transform)  →  SQL Server (business queries)  �
 ## Repository Structure
 
 ```
-├── image/
-│   └── dashboard.png                          # dashboard screenshot
+├── dashboard.png                              # dashboard screenshot                            
 ├── customer_shopping_behavior.csv             # raw data
 ├── customer_shopping_behavior_cleaned.csv     # cleaned data (output of the notebook)
 ├── Customer_Shopping_Behavior.ipynb           # cleaning, feature engineering, EDA, load to SQL Server
